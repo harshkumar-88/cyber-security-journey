@@ -1,4 +1,4 @@
-# bandit game level 7
+# bandit game level 7 to 8
 # question 
 In this level the password is written in file/folder data.txt beside "millionth" word and i have to find it
 
